@@ -1,0 +1,78 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #f3e8ff, #ffffff);
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: 900;
+  color: darkmagenta;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+form {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(142, 68, 173, 0.2);
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #6a0dad;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #a855f7;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+.caution {
+  color: magenta;
+  font-size: 0.7rem;
+  margin-top: 5px;
+}
+.stu-id {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
